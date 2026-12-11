@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://planb438.github.io/acb-landscaping/sitemap.xml
